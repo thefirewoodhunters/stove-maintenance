@@ -3,11 +3,15 @@
 :root{--bg:#f5f3ef;--card:#fff;--ink:#1f2822;--muted:#778078;--line:#e2e0da;--green:#385445;--green2:#dfe9e1;--orange:#b56b2b;--red:#a84c3c;--shadow:0 4px 18px #0000000d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif;padding-bottom:86px}button,input,select,textarea{font:inherit}button{border:0}.app{max-width:760px;margin:auto}.top{position:sticky;top:0;z-index:5;background:#1d2721;color:white;padding:calc(12px + env(safe-area-inset-top)) 16px 12px}.toprow{display:flex;justify-content:space-between;align-items:center}.title{font-weight:800;font-size:19px}.sub{font-size:11px;color:#bdc7bf;margin-top:2px}.iconbtn{background:#ffffff18;color:#fff;border-radius:12px;padding:10px 12px}.main{padding:14px}.view{display:none}.view.active{display:block}.hero{background:linear-gradient(135deg,#314a3a,#203126);color:#fff;border-radius:20px;padding:18px;margin-bottom:14px;box-shadow:var(--shadow)}.hero h1{font-size:23px;margin:0 0 4px}.hero p{margin:0;color:#d8e1da;font-size:13px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}.stat,.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}.stat b{display:block;font-size:23px}.stat span{font-size:12px;color:var(--muted)}.section{font-size:16px;font-weight:800;margin:18px 2px 9px}.row{display:flex;gap:9px;align-items:center}.between{justify-content:space-between}.search{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:10px;outline:none}.btn{min-height:46px;border-radius:14px;padding:0 15px;font-weight:700;cursor:pointer}.primary{background:var(--green);color:#fff}.light{background:var(--green2);color:var(--green)}.ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}.danger{background:#f8e6e2;color:var(--red)}.full{width:100%}.customer{margin-bottom:10px}.customer h3{margin:0 0 4px;font-size:16px}.customer p{margin:0;color:var(--muted);font-size:12px}.pill{display:inline-block;background:#eef1ee;color:#526258;border-radius:999px;padding:5px 8px;font-size:11px}.pill.warn{background:#fff0df;color:#a45d20}.pill.over{background:#f9e4df;color:#a54838}.schedule{border-left:4px solid var(--green);padding-left:12px}.schedule.overdue{border-left-color:var(--red)}.schedule h3{margin:0 0 5px;font-size:15px}.schedule small{color:var(--muted)}.fab{position:fixed;z-index:6;right:16px;bottom:78px;background:#b56b2b;color:#fff;border-radius:999px;padding:14px 18px;font-weight:800;box-shadow:0 7px 22px #0003}.bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:8px max(10px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.bottom button{background:none;color:#68716b;font-size:11px;padding:6px}.bottom button.active{color:var(--green);font-weight:800}.bottom .ico{font-size:19px;display:block;margin-bottom:2px}.form label{display:block;font-size:12px;color:#5f6862;margin:13px 2px 6px}.form input,.form select,.form textarea{width:100%;border:1px solid var(--line);background:#fff;border-radius:13px;padding:12px;outline:none}.form textarea{min-height:100px;resize:vertical}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{padding:10px 13px;border:1px solid var(--line);border-radius:999px;background:#fff}.chip.sel{background:var(--green);color:#fff;border-color:var(--green)}.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.photo-grid img{width:100%;aspect-ratio:1;border-radius:10px;object-fit:cover}.back{margin-bottom:10px}.history{position:relative;padding-left:18px}.history:before{content:"";position:absolute;left:5px;top:3px;bottom:3px;width:2px;background:#d7ddd8}.record{position:relative;margin-bottom:11px}.record:before{content:"";position:absolute;left:-17px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--green)}.record h3{margin:0;font-size:14px}.record p{margin:5px 0;color:#5f6862;font-size:12px}.record .compare{background:#f3f5f2;border-radius:10px;padding:8px;margin-top:6px}.barrow{display:grid;grid-template-columns:58px 1fr 48px;gap:7px;align-items:center;font-size:11px;margin:8px 0}.bar{height:9px;background:#e7e9e5;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green);border-radius:99px}.empty{text-align:center;color:var(--muted);padding:28px 10px}.modal{display:none;position:fixed;inset:0;background:#0006;z-index:20;padding:16px;overflow:auto}.modal.show{display:block}.sheet{background:var(--bg);border-radius:20px;margin:20px auto;max-width:680px;padding:16px 14px 25px}.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#222;color:#fff;padding:10px 14px;border-radius:999px;font-size:12px;display:none;z-index:30}.toast.show{display:block}.muted{color:var(--muted)}.small{font-size:12px}@media(min-width:700px){.bottom{max-width:760px;margin:auto}.fab{right:calc((100vw - 760px)/2 + 16px)}}
 
 @media print{
- body{background:#fff!important;padding:0!important;margin:0!important;color:#222!important}
- body>*:not(#printArea){display:none!important}
- #printArea{display:block!important;position:static!important;width:100%!important;padding:0!important;background:#fff!important;color:#222!important;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+ @page{size:A4 portrait;margin:0}
+ html,body{background:#fff!important;padding:0!important;margin:0!important;color:#222!important;width:210mm!important;min-height:297mm!important}
+ /* printArea は .app の中にあるため、親の .app は隠さず兄弟要素だけを隠す */
+ body>*:not(.app){display:none!important}
+ .app{display:block!important;position:static!important;width:210mm!important;max-width:none!important;min-height:0!important;margin:0!important;padding:0!important;background:#fff!important;box-shadow:none!important;overflow:visible!important}
+ .app>*:not(#printArea){display:none!important}
+ #printArea{display:block!important;position:static!important;width:210mm!important;max-width:none!important;margin:0!important;padding:0!important;background:#fff!important;color:#222!important;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
  #printArea *{box-sizing:border-box}
- .old-page{width:100%;min-height:250mm;padding:16mm 14mm 13mm;position:relative;break-after:page;page-break-after:always}
+ .old-page{width:210mm;min-height:297mm;padding:16mm 14mm 13mm;position:relative;break-after:page;page-break-after:always;overflow:hidden}
  .old-page:last-child{break-after:auto;page-break-after:auto}
  .old-head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #333;padding-bottom:5mm;margin-bottom:5mm}
  .old-head h1{font-size:21px;margin:0 0 3mm;font-weight:800;letter-spacing:.02em}
@@ -65,45 +69,6 @@ function save(){
     catch(e){storageOK=false;}
   }
   renderAll();
-}
-function backupData(){
-  try{
-    const payload={app:'stove-maintenance',version:1,exportedAt:new Date().toISOString(),data:{customers:data.customers,records:data.records}};
-    const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json;charset=utf-8'});
-    const url=URL.createObjectURL(blob);
-    const a=document.createElement('a');
-    a.href=url;
-    a.download='薪ストーブ管理_バックアップ_'+today()+'.json';
-    a.style.display='none';
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(()=>URL.revokeObjectURL(url),60000);
-    toast('バックアップの保存を開始しました。ファイルに保存されたか確認してください。');
-  }catch(e){
-    alert('データを書き出せませんでした。Safariでアプリを開き直して、もう一度お試しください。');
-  }
-}
-function restoreData(input){
-  const file=input.files&&input.files[0];
-  if(!file)return;
-  const reader=new FileReader();
-  reader.onload=()=>{
-    try{
-      const payload=JSON.parse(reader.result);
-      const d=payload&&payload.data?payload.data:payload;
-      if(!d||!Array.isArray(d.customers)||!Array.isArray(d.records))throw new Error('invalid');
-      if(!confirm('現在のデータをバックアップの内容に置き換えます。先に今のデータを書き出しましたか？'))return;
-      data={customers:d.customers,records:d.records};
-      localStorage.setItem(KEY,JSON.stringify(data));
-      storageOK=true;
-      renderAll();
-      alert('データを復元しました。');
-    }catch(e){alert('このバックアップファイルを読み込めませんでした。正しいJSONファイルを選んでください。');}
-    finally{input.value='';}
-  };
-  reader.onerror=()=>{alert('ファイルを読み込めませんでした。');input.value='';};
-  reader.readAsText(file);
 }
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
 function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
@@ -190,11 +155,17 @@ function printCustomerPDF(customerId,mode='customer'){
     const r=last||{};
     html=`<div class="old-page"><header class="old-head"><div><h1>薪ストーブ メンテナンス結果報告書</h1><div class="old-sub">発行日：${issued}</div></div>${logo}</header><section class="old-box old-customer"><h2>${escP(c.name)} 様</h2><div>${escP(c.address)||'—'}</div><div>${escP(c.maker)||'—'} ${escP(c.model)||''}</div></section><section class="old-box"><h2>今回のメンテナンス</h2><div class="old-date"><b>実施日：</b>${r.date?fmt(r.date):'—'} ${r.time||''}</div><div class="old-compare-grid"><div><b>煤の量</b><br>${r.soot||0} g</div><div><b>薪1㎥あたりの煤</b><br>${perM3(r)}</div><div><b>薪の使用量</b><br>${r.wood||0} ${escP(r.woodUnit)}</div></div><div class="old-detail">薪の種類：${escP(r.woodType)||'—'}<br><br>実施内容：<br>${escP(r.content)||'—'}</div></section>${cmp}</div><div class="old-page"><section class="old-box old-message">今回のメンテナンス結果をご報告します。ご不明な点がありましたらお気軽にお問い合わせください。</section><footer class="old-footer">${contact}${logo}</footer></div>`;
   }
-  const area=document.getElementById('printArea'); area.innerHTML=html; area.style.display='block';
+  const area=document.getElementById('printArea');
+  area.innerHTML=html;
+  area.style.display='block';
   const imgs=[...area.querySelectorAll('img')];
-  Promise.all(imgs.map(img=>new Promise(resolve=>{if(img.complete)resolve();else{img.onload=resolve;img.onerror=resolve;}}))).then(()=>setTimeout(()=>window.print(),350));
+  const waitForImages=Promise.all(imgs.map(img=>new Promise(resolve=>{
+    if(img.complete && img.naturalWidth>0) resolve();
+    else {img.onload=resolve; img.onerror=resolve; setTimeout(resolve,2500);}
+  })));
   const restore=()=>{area.style.display='none';window.removeEventListener('afterprint',restore)};
   window.addEventListener('afterprint',restore,{once:true});
+  waitForImages.then(()=>setTimeout(()=>window.print(),500));
 }
 
 function modal(html){document.getElementById('modalBody').innerHTML=html;document.getElementById('modal').classList.add('show')}function closeModal(){document.getElementById('modal').classList.remove('show')}function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1800)}
